@@ -1,5 +1,50 @@
 # 💫 About Me:
-🔥 GitHub About Me – Professional Introduction<br><br>I’m Mohamed Ramadan Zaki, a Full-Stack Software Engineer & PHP/Laravel Developer with strong experience in building scalable, high-performance web and mobile applications. I hold a Bachelor’s degree in Computer Science from Beni-Suef University with a GPA of 3.34, and I led an award-winning graduation project (EZYStore – AI-powered E-commerce Builder, Grade A+ 100/100).<br><br>Over the past years, I’ve worked with multiple companies such as Rdivxe, Knzit, NofalSEO, and Active4web, as well as completing numerous freelance projects across e-commerce, logistics, ride-hailing, finance, education, and healthcare systems.<br>I specialize in building:<br><br>RESTful APIs<br><br>SaaS platforms<br><br>AI-powered systems<br><br>E-commerce solutions<br><br>Cross-platform mobile applications<br><br>Complex dashboards and management systems<br><br>I have hands-on experience across the full development lifecycle — from planning and system design to deployment, optimization, and scaling. I’m known for clean architecture, strong debugging skills, fast execution, and the ability to integrate third-party APIs and cloud services smoothly.<br><br>🚀 Technical Skills<br>Backend<br><br>PHP (Native, Laravel, Lumen)<br><br>RESTful APIs<br><br>MVC Architecture, SOLID, Design Patterns<br><br>Authentication, Payment Integrations<br><br>SEO Optimization<br><br>Unit Testing<br><br>Basic Microservices Understanding<br><br>Frontend<br><br>HTML, CSS, JavaScript<br><br>Bootstrap, jQuery, Ajax<br><br>Livewire<br><br>UX Enhancements & Responsive Design<br><br>Programming<br><br>PHP, JavaScript, C++, Python, Java<br><br>Databases<br><br>MySQL, MongoDB, Firebase (Auth & Notifications)<br><br>Tools & DevOps<br><br>Git & GitHub<br><br>Firebase, AWS<br><br>Laravel Telescope<br><br>Socialite (Google/Facebook Login)<br><br>Zoom API, Mailgun, Gmail Integrations<br><br>AI APIs (DeepSeek, Gemini, OpenAI integrations)<br><br>AI & Machine Learning<br><br>Good understanding of ANN, CNN, Deep Learning Architectures<br><br>Model training & evaluation fundamentals<br><br>Applying AI with system development (e.g., AI-powered store builders, automation tools)<br><br>🧠 Core Strengths<br><br>Strong analytical & problem-solving skills<br><br>Fast learner with a research mindset<br><br>Excellent teamwork & leadership (Project Team Leader)<br><br>Experience handling large real-world systems<br><br>Ability to work under pressure (ICPC Problem-Solving Background)<br><br>📚 Education<br><br>B.Sc. in Computer Science – Beni Suef University (2021–2025)<br><br>Major: Computer Science<br><br>GPA: 3.34<br><br>Graduation Project: EZYStore (AI-powered E-commerce Builder) – A+<br><br>🏆 Awards & Activities<br><br>1st place in a university general knowledge competition<br><br>Participated in competitive programming (ICPC)<br><br>🧾 Top Projects<br><br>(Ready to link on GitHub profile)<br><br>EZYStore – AI E-Commerce Builder (Like Shopify)<br><br>OYA – Shipping & Financial Transfers System<br><br>Seda – Ride-Hailing App (Uber-like)<br><br>GateIn – Job Listing & Courses System<br><br>Crypto Wallet System<br><br>Storm of Gold – Financial Market Monitor<br><br>YC Academy – Educational System<br><br>Part-Mart – Auto Parts Marketplace<br><br>Utopia Doctors – Medical/Clinic System<br><br>… and many custom systems for logistics, finance, education, healthcare, online stores, dashboards, and internal business tools.<br><br>🤝 Let’s Connect<br><br>Location: Beni-Suef, Egypt<br><br>Email: mohamedramadenzaki@gmail.com<br><br>LinkedIn: linkedin.com/in/mohamed-ramadan-zaki<br><br>GitHub: https://github.com/m0-ramadan
+🔥 GitHub About Me – Short Version
+
+I’m Mohamed Ramadan, a Full-Stack Software Engineer & Laravel Developer with strong experience in building scalable web and mobile applications.
+I’ve worked with companies like Rdivxe, Knzit, NofalSEO, Active4web,Renix and delivered many freelance projects across e-commerce, logistics, ride-hailing, finance, education, and healthcare.
+
+I specialize in:
+
+RESTful APIs & SaaS platforms
+
+AI-powered systems
+
+E-commerce solutions
+
+Cross-platform mobile apps
+
+Dashboards & management systems
+
+I have strong skills in Laravel, PHP, JavaScript, MySQL, Firebase, AWS, and experience across the full development lifecycle with clean architecture, debugging, and system optimization.
+
+🚀 Tech Stack
+
+Backend: PHP (Laravel, Lumen), REST APIs, SOLID, Design Patterns
+Frontend: HTML, CSS, JS, Bootstrap, jQuery, Ajax, Livewire
+Databases: MySQL, MongoDB, Firebase
+Tools: Git/GitHub, Telescope, Socialite, Mailgun, Zoom API
+AI: ANN, CNN basics, AI integrations (DeepSeek, Gemini, OpenAI)
+
+🧠 Strengths
+
+Problem-solving, fast learning, leadership, working under pressure (ICPC background).
+
+🎓 Education
+
+B.Sc. Computer Science – Beni Suef University
+GPA 3.34 — Graduation Project EZYStore (A+)
+
+🧾 Top Projects
+
+EZYStore · OYA · Seda · GateIn · Storm of Gold · YC Academy · Part-Mart · Utopia Doctors
+
+🤝 Contact
+
+Email: mohamedramadenzaki@gmail.com
+
+LinkedIn: linkedin.com/in/mohamed-ramadan-zaki
+GitHub: github.com/m0-ramadan
 
 
 ## 🌐 Socials:
