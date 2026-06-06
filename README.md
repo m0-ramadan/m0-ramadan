@@ -1,5 +1,4 @@
 # 💫 About Me:
-🔥 GitHub About Me – Short Version
 
 I’m Mohamed Ramadan, a Full-Stack Software Engineer & Laravel Developer with strong experience in building scalable web and mobile applications.
 I’ve worked with companies like Rdivxe, Knzit, NofalSEO, Active4web,Renix and delivered many freelance projects across e-commerce, logistics, ride-hailing, finance, education, and healthcare.
